@@ -1,26 +1,29 @@
 {
-  "version": 1,
+  "version": 2,
   "composer": [
+    "form[data-chatgpt-composer] [data-composer-markdown][contenteditable=\"true\"]",
     "#prompt-textarea",
     "[data-testid=\"prompt-textarea\"]",
     "div[contenteditable=\"true\"][id=\"prompt-textarea\"]",
-    "textarea[name=\"prompt-textarea\"]",
-    "form[data-chatgpt-composer] [data-composer-markdown][contenteditable=\"true\"]"
+    "textarea[name=\"prompt-textarea\"]"
   ],
   "send": [
+    "form[data-chatgpt-composer] button[type=\"submit\"]:not([disabled])",
     "[data-testid=\"send-button\"]:not([disabled])",
     "button[aria-label*=\"Send prompt\"]:not([disabled])",
     "form button[type=\"submit\"]:not([disabled])"
   ],
   "stop": [
+    "[data-talvt-turn-state=\"in_progress\"]",
     "[data-testid=\"stop-button\"]",
     "button[aria-label*=\"Stop streaming\"]",
-    "button[aria-label*=\"Stop generating\"]"
+    "button[aria-label*=\"Stop generating\"]",
+    "form[data-chatgpt-composer] button[aria-label=\"Ngừng\"]"
   ],
   "assistant": [
+    "h4[data-conversation-role=\"assistant\"]",
     "[data-message-author-role=\"assistant\"]",
-    "[data-turn=\"assistant\"]",
-    "[data-conversation-role=\"assistant\"]"
+    "[data-turn=\"assistant\"]"
   ],
   "markdown": [
     ".markdown",
